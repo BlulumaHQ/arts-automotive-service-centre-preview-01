@@ -84,13 +84,13 @@ function Services() {
         </div>
         <div ref={ref} className="svc-grid mt-12 grid gap-px overflow-hidden rounded-[18px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-5 md:mt-16">
           {SERVICES.map((s, i) => (
-            <FakeLink key={s.slug} href={s.href} className="svc group relative flex flex-col gap-4 bg-white p-6 no-underline md:p-7" style={{ ["--i" as string]: i }}>
-              <span className="svc-lamp grid h-14 w-14 place-items-center rounded-[14px]"><SvcIcon k={s.icon} className="h-9 w-9" /></span>
+            <FakeLink key={s.slug} href={s.href} className="svc group relative flex flex-row items-start gap-4 bg-white p-5 no-underline sm:flex-col sm:p-6 md:p-7" style={{ ["--i" as string]: i }}>
+              <span className="svc-lamp grid h-12 w-12 shrink-0 place-items-center rounded-[14px] sm:h-14 sm:w-14"><SvcIcon k={s.icon} className="h-9 w-9" /></span>
               <span>
                 <span className="block font-display text-[22px] font-semibold leading-tight">{s.title}</span>
                 <span className="mt-1.5 block text-[16px] leading-[1.5] text-slate">{s.desc}</span>
               </span>
-              <span className="svc-go mt-auto text-[15px] font-semibold text-blue-d">Details →</span>
+              <span className="svc-go mt-auto text-[15px] font-semibold text-blue-d max-sm:hidden">Details →</span>
             </FakeLink>
           ))}
         </div>

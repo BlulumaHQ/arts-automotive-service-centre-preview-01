@@ -108,7 +108,7 @@ export function SiteFooter() {
       <div className="wrap relative pt-16 md:pt-24">
         <p className="kicker text-amber">Back on the road</p>
         <p className="mt-3 font-display text-[46px] font-semibold leading-[0.95] md:text-[80px]">One call gets it <span className="text-amber">rolling.</span></p>
-        <div className="mt-8 md:mt-10"><Odometer /></div>
+        <div className="mt-8 md:mt-10"><Odometer /><p className="mt-3 text-[17px] text-[#B5C4DA]">Call the shop: <a href={FACTS.phoneHref} className="font-semibold text-paper no-underline hover:text-amber">{FACTS.phone}</a></p></div>
         <div className="mt-8 flex flex-wrap gap-3">
           <Magnetic><a href="#estimate" className="btn btn-amber">Get an estimate</a></Magnetic>
           <Magnetic><a href={FACTS.maps} target="_blank" rel="noopener" className="btn btn-line">Directions</a></Magnetic>
