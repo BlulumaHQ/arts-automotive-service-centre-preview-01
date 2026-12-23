@@ -1,0 +1,37 @@
+// ── 每個新站只改這個檔 ───────────────────────────────────────────
+// SITE_URL drives canonical, OG URLs and the sitemap. Preview stage uses
+// https://<slug>.designpreview.dev; switch to the client domain at Pre-launch.
+export const SITE_URL = "https://arts-automotive-service-centre-preview-01.designpreview.dev";
+export const SITE_SLUG = "arts-automotive-service-centre-preview-01"; // = repo name = Worker name
+export const SITE_NAME = "Art's Automotive Service Centre";
+export const SITE_LANG = "en";
+export const HOME_DESCRIPTION =
+  "Good and honest auto repair in Vancouver for over 28 years. Art's Automotive Service Centre at 675 Clark Drive: engine, brakes, transmission, electrical, cooling, suspension, exhaust and A/C for import and domestic cars. BCAA Approved. Call (604) 879-8555.";
+export const OG_IMAGE = "/images/og-image.jpg"; // 1200×630, homepage only
+
+// ── Preview mode（寄給潛在客戶看的 preview）───────────────────────────
+// true  = 低解析圖（images-src → 1200px）、到期自動下架、右鍵/拖曳存圖關閉、
+//         footer 版權聲明、全站 noindex。
+// false = 正式上線：以上全部拿掉，圖片改出高解析。上線時一定要改成 false。
+export const PREVIEW_MODE = true;
+// 到期日（溫哥華時間，這天結束後下架）。第一次部署時設成「今天 + 14 天」。
+// 被拒絕、要提早下架：改成今天以前的日期再部署。
+export const PREVIEW_EXPIRES = "2027-01-06";
+
+// Which of Sony's companies built this site → footer credit.
+export type BrandKey = "bluluma" | "sonykun" | "swiftlift" | "swiftsite" | "shinya" | "none";
+export const BUILT_BY: BrandKey = "sonykun";
+
+export const BRANDS: Record<Exclude<BrandKey, "none">, { name: string; url: string }> = {
+  bluluma: { name: "Bluluma Design", url: "https://bluluma.com" },
+  sonykun: { name: "Sonykun Design", url: "https://sonykundesign.com" },
+  swiftlift: { name: "SwiftLift", url: "https://swiftlift.app" },
+  swiftsite: { name: "SwiftSite", url: "https://swiftsite.ca" },
+  shinya: { name: "Shinya AI & Digital Solutions", url: "https://shinya.ai" },
+};
+
+// Contact form: where enquiries go once the client's Resend is connected.
+export const FORM_TO = "owner@example.com"; // the old site lists no email: ask the client before go-live
+export const FORM_FROM = "Website <hello@send.example.com>"; // client's verified Resend domain
+
+export const NAV = [{ href: "/", label: "Home" }] as const;
