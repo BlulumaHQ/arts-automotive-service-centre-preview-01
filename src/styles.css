@@ -334,3 +334,4 @@ html.ld .ld-sheet { display: grid; place-items: center; position: fixed; inset: 
   html.ld .ld-sheet { display: none; }
 }
 @media (max-width: 480px) { .hero-ctas > :nth-child(2) { display: none; } }
+.rv-slat { margin-bottom: -1px; }
